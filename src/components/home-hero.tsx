@@ -1,7 +1,16 @@
+import localFont from "next/font/local";
 import { MapPin } from "lucide-react";
 import { business } from "@/lib/business";
 import { images } from "@/lib/images";
 import { InquiryLink, Photograph, TextLink } from "@/components/editorial";
+
+const heroFont = localFont({
+  src: "../../node_modules/@fontsource/baskervville/files/baskervville-latin-500-normal.woff2",
+  weight: "500",
+  style: "normal",
+  display: "swap",
+  adjustFontFallback: "Times New Roman",
+});
 
 export function HomeHero() {
   return (
@@ -9,7 +18,7 @@ export function HomeHero() {
       <div className="container-site hero-layout">
         <div className="hero-copy">
           <p className="eyebrow small-rule">{business.serviceArea}</p>
-          <h1 id="home-title">
+          <h1 id="home-title" className={heroFont.className}>
             <span>Your moment.{" "}</span>
             <span>Beautifully celebrated.</span>
           </h1>
