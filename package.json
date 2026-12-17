@@ -16,7 +16,7 @@
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.2.0",
     "@fontsource-variable/manrope": "^5.2.0",
-    "@fontsource/baskervville": "^5.3.1",
+    "@fontsource/lora": "^5.3.1",
     "@hookform/resolvers": "^5.2.0",
     "@vercel/analytics": "^2.0.0",
     "lucide-react": "^0.577.0",

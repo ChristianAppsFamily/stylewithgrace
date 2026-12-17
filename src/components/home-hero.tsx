@@ -5,9 +5,9 @@ import { images } from "@/lib/images";
 import { InquiryLink, Photograph, TextLink } from "@/components/editorial";
 
 const heroFont = localFont({
-  src: "../../node_modules/@fontsource/baskervville/files/baskervville-latin-500-normal.woff2",
+  src: "../../node_modules/@fontsource/lora/files/lora-latin-500-italic.woff2",
   weight: "500",
-  style: "normal",
+  style: "italic",
   display: "swap",
   adjustFontFallback: "Times New Roman",
 });
