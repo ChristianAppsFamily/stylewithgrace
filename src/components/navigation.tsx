@@ -122,11 +122,16 @@ function HomeInquiryDock() {
     const mainButton = document.querySelector(".hero-actions .button");
     if (!mainButton) return;
 
-    const observer = new IntersectionObserver(([entry]) => {
-      setPastMainButton(entry.boundingClientRect.bottom <= 0);
-    });
+    const updateVisibility = () => {
+      setPastMainButton(mainButton.getBoundingClientRect().bottom <= 0);
+    };
+    const observer = new IntersectionObserver(updateVisibility);
     observer.observe(mainButton);
-    return () => observer.disconnect();
+    window.addEventListener("scroll", updateVisibility, { passive: true });
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", updateVisibility);
+    };
   }, []);
 
   return pastMainButton ? <InquiryDock /> : null;

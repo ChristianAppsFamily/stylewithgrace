@@ -42,6 +42,16 @@ for (const width of [320, 375, 390, 430, 768, 1024, 1440]) {
   });
 }
 
+test("mobile booking dock appears after scrolling past the hero on a short screen", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 280 });
+  await page.goto("/");
+  const dock = page.locator(".mobile-inquiry");
+  await expect(page.locator(".hero-actions .button")).not.toBeInViewport();
+  await expect(dock).toBeHidden();
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await expect(dock).toBeVisible();
+});
+
 test("pages, images, metadata, and internal links resolve", async ({ page, request }) => {
   const errors: string[] = [];
   const titles = new Set<string>();
