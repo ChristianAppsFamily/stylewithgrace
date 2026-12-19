@@ -15,18 +15,31 @@ const concept = {
   permissions: "Created for this site as an illustrative concept.",
 } as const;
 
+const supplied = {
+  source: "Style With Grace Events",
+  status: "concept",
+  credit: "Photo supplied by Style With Grace Events",
+  permissions: "Provided for the website color preview.",
+} as const;
+
 export const images = {
   hero: {
-    ...concept,
-    src: "/images/hero/garden-celebration.webp",
-    alt: "Friends laughing together around a garden table filled with flowers",
-    focalPoint: "60% 48%",
+    ...supplied,
+    src: "/images/preview/ladies-brunch.webp",
+    alt: "Three friends laughing over brunch at a garden table with fresh flowers",
+    focalPoint: "50% 45%",
   },
   milestone: {
-    ...concept,
-    src: "/images/events/milestone-dinner.webp",
-    alt: "Birthday dinner setting with candlelight and a sculptural balloon arrangement",
-    focalPoint: "53% 49%",
+    ...supplied,
+    src: "/images/preview/poolside-milestone.webp",
+    alt: "Guests laughing around a poolside birthday table with a cake and gold balloons",
+    focalPoint: "50% 37%",
+  },
+  prom: {
+    ...supplied,
+    src: "/images/preview/formal-portrait.webp",
+    alt: "Two guests in a tuxedo and emerald gown against a greenery wall with warm lights",
+    focalPoint: "50% 38%",
   },
   milestoneDetail: {
     ...concept,
@@ -35,10 +48,10 @@ export const images = {
     focalPoint: "50% 55%",
   },
   brunch: {
-    ...concept,
-    src: "/images/events/colorful-brunch.webp",
-    alt: "Sunny brunch tablescape with flowers, white linens, and decorative glassware",
-    focalPoint: "50% 48%",
+    ...supplied,
+    src: "/images/preview/ladies-brunch.webp",
+    alt: "Three friends laughing over brunch at a garden table with fresh flowers",
+    focalPoint: "50% 45%",
   },
   brunchDetail: {
     ...concept,
@@ -47,10 +60,10 @@ export const images = {
     focalPoint: "54% 49%",
   },
   children: {
-    ...concept,
-    src: "/images/events/pastel-birthday.webp",
-    alt: "Birthday dessert table with balloon accents and a playful backdrop",
-    focalPoint: "51% 48%",
+    ...supplied,
+    src: "/images/preview/garden-birthday.webp",
+    alt: "A family gathered around a flower-topped birthday cake beside pastel balloons",
+    focalPoint: "50% 48%",
   },
   childrenDetail: {
     ...concept,

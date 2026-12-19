@@ -67,12 +67,15 @@ export function PageIntro({ title, description, eyebrow }: { title: ReactNode; d
   );
 }
 
-export function CelebrationCard({ event }: { event: Celebration }) {
+export function CelebrationCard({ event, sizes = "(min-width: 1520px) 458px, (min-width: 768px) 30vw, 92vw" }: {
+  event: Celebration;
+  sizes?: string;
+}) {
   return (
     <article>
       <Link className="celebration-card" href={"/events/" + event.slug}>
         <div className="celebration-image">
-          <Photograph asset={event.photographs[0]} sizes="(min-width: 1520px) 458px, (min-width: 768px) 30vw, 92vw" />
+          <Photograph asset={event.photographs[0]} sizes={sizes} />
         </div>
         <div className="celebration-caption">
           <h3>{event.title}</h3>
