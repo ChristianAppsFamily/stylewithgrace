@@ -24,10 +24,10 @@ const supplied = {
 
 export const images = {
   hero: {
-    ...supplied,
-    src: "/images/preview/ladies-brunch.webp",
-    alt: "Three friends laughing over brunch at a garden table with fresh flowers",
-    focalPoint: "50% 45%",
+    ...concept,
+    src: "/images/hero/garden-celebration.webp",
+    alt: "Friends laughing together around a garden table filled with flowers",
+    focalPoint: "60% 48%",
   },
   milestone: {
     ...supplied,
