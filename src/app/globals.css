@@ -169,7 +169,6 @@ body:has(dialog[open]) { overflow: hidden; }
   line-height: 1.25;
   letter-spacing: .38em;
 }
-.site-footer .wordmark-events::after { content: ""; width: 21px; height: 2px; background: var(--accent); }
 
 .desktop-nav { display: flex; align-items: center; gap: clamp(20px, 2.65vw, 43px); }
 .nav-link {

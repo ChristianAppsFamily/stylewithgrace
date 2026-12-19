@@ -17,7 +17,7 @@ export function HomeHero() {
     <section className="home-hero" aria-labelledby="home-title">
       <div className="container-site hero-layout">
         <div className="hero-copy">
-          <p className="eyebrow small-rule">{business.serviceArea}</p>
+          <p className="eyebrow">{business.serviceArea}</p>
           <h1 id="home-title" className={heroFont.className}>
             <span>Your moment.{" "}</span>
             <span>Beautifully celebrated.</span>
