@@ -5,9 +5,9 @@ import { images } from "@/lib/images";
 import { InquiryLink, Photograph, TextLink } from "@/components/editorial";
 
 const heroFont = localFont({
-  src: "../../node_modules/@fontsource/lora/files/lora-latin-500-italic.woff2",
-  weight: "500",
-  style: "italic",
+  src: "../../node_modules/@fontsource/great-vibes/files/great-vibes-latin-400-normal.woff2",
+  weight: "400",
+  style: "normal",
   display: "swap",
   adjustFontFallback: "Times New Roman",
 });

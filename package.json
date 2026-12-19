@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.2.0",
+    "@fontsource/great-vibes": "^5.3.1",
     "@fontsource/lora": "^5.3.1",
     "@hookform/resolvers": "^5.2.0",
     "@vercel/analytics": "^2.0.0",
