@@ -105,10 +105,7 @@ export function MobileNavigation() {
   );
 }
 
-export function StickyInquiry() {
-  const pathname = usePathname();
-  if (pathname === "/inquire") return null;
-
+function InquiryDock() {
   return (
     <div className="mobile-inquiry">
       <Link className="button button--accent" href="/inquire" data-analytics="inquiry_cta_click" data-placement="mobile_sticky">
@@ -116,4 +113,27 @@ export function StickyInquiry() {
       </Link>
     </div>
   );
+}
+
+function HomeInquiryDock() {
+  const [pastMainButton, setPastMainButton] = useState(false);
+
+  useEffect(() => {
+    const mainButton = document.querySelector(".hero-actions .button");
+    if (!mainButton) return;
+
+    const observer = new IntersectionObserver(([entry]) => {
+      setPastMainButton(entry.boundingClientRect.bottom <= 0);
+    });
+    observer.observe(mainButton);
+    return () => observer.disconnect();
+  }, []);
+
+  return pastMainButton ? <InquiryDock /> : null;
+}
+
+export function StickyInquiry() {
+  const pathname = usePathname();
+  if (pathname === "/inquire") return null;
+  return pathname === "/" ? <HomeInquiryDock /> : <InquiryDock />;
 }

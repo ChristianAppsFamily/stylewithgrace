@@ -16,6 +16,16 @@ for (const width of [320, 375, 390, 430, 768, 1024, 1440]) {
     await page.goto("/");
     const sticky = page.locator(".mobile-inquiry");
     if (width < 768) {
+      await page.setViewportSize({ width, height: 650 });
+      await expect(sticky).toBeHidden();
+      const mainButton = page.locator(".hero-actions .button");
+      await expect(mainButton).toBeInViewport();
+      await expect(page.locator(".hero-image")).toBeInViewport({ ratio: 0.65 });
+      await page.evaluate(() => window.scrollTo(0, document.querySelector(".home-hero")!.getBoundingClientRect().height));
+      await expect(sticky).toBeVisible();
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await expect(sticky).toBeHidden();
+      await page.evaluate(() => window.scrollTo(0, document.querySelector(".home-hero")!.getBoundingClientRect().height));
       await expect(sticky).toBeVisible();
       const privacy = page.getByRole("link", { name: "Privacy Policy", exact: true });
       await privacy.focus();
