@@ -1,8 +1,7 @@
 import localFont from "next/font/local";
-import { MapPin } from "lucide-react";
 import { business } from "@/lib/business";
 import { images } from "@/lib/images";
-import { InquiryLink, Photograph, TextLink } from "@/components/editorial";
+import { InquiryLink, Photograph } from "@/components/editorial";
 
 const heroFont = localFont({
   src: "../../node_modules/@fontsource/great-vibes/files/great-vibes-latin-400-normal.woff2",
@@ -25,9 +24,7 @@ export function HomeHero() {
           <p className="hero-description">Event planning and design for your reason to gather.</p>
           <div className="hero-actions">
             <InquiryLink placement="hero" accent>Plan Your Celebration</InquiryLink>
-            <TextLink href="/events">Explore Our Events</TextLink>
           </div>
-          <p className="hero-location"><MapPin size={15} strokeWidth={1.7} aria-hidden="true" /> Based in {business.base}</p>
         </div>
         <figure className="hero-photo">
           <div className="hero-image">
