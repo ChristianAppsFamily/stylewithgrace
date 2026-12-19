@@ -21,7 +21,7 @@ export function HomeHero() {
             <span>Your moment.{" "}</span>
             <span>Beautifully celebrated.</span>
           </h1>
-          <p className="hero-description">Event planning and design for your reason to gather.</p>
+          <p className="hero-description">Event planning and design.</p>
           <div className="hero-actions">
             <InquiryLink placement="hero" accent>Plan Your Celebration</InquiryLink>
           </div>

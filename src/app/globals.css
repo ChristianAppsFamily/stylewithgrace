@@ -215,7 +215,7 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 .hero-copy h1 span { display: block; }
 .hero-copy h1 span:first-child { margin-bottom: .25em; }
-.hero-description { max-width: 33ch; margin-top: 20px; color: #e4e4e4; font-size: clamp(1rem, 1.4vw, 1.125rem); text-wrap: balance; }
+.hero-description { margin-top: 20px; color: #e4e4e4; font-size: clamp(1rem, 1.4vw, 1.125rem); }
 .hero-actions { margin-top: 20px; }
 .hero-photo {
   display: grid;
@@ -520,14 +520,18 @@ figure figcaption { margin-top: 7px; color: var(--secondary); font-size: .73rem;
   }
   .mobile-inquiry .button { width: 100%; }
   .mobile-inquiry :focus-visible { outline-color: var(--accent); }
-  .hero-layout { gap: 20px; padding-block: 22px 20px; }
+  .hero-layout { gap: 16px; padding-block: 20px 16px; }
   .hero-copy h1 { margin-top: 13px; font-size: clamp(2.12rem, 11.75vw, 3.6rem); }
-  .hero-description { max-width: 31ch; margin-top: 9px; }
+  .hero-description { margin-top: 9px; }
   .hero-actions { display: grid; align-self: stretch; margin-top: 13px; }
   .hero-actions .button { min-height: 49px; font-size: .82rem; }
   .hero-image { aspect-ratio: 1.5; }
-  .featured-section { padding-block: 36px 40px; }
-  .featured-section .celebration-grid { margin-top: 23px; }
+  .hero-photo .photo-label { padding-top: 6px; line-height: 1.4; }
+  .featured-section { padding-block: 25px 36px; }
+  .featured-heading { display: grid; gap: 6px; }
+  .featured-heading h2 { font-size: clamp(1.75rem, 8vw, 2.125rem); text-wrap: balance; }
+  .featured-section .celebration-grid { margin-top: 16px; }
+  .featured-section .celebration-image { aspect-ratio: 1.5; }
   .celebration-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .celebration-caption { min-height: 51px; }
   .celebration-caption h3 { font-size: 1.6rem; }
