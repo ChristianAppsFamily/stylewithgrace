@@ -3,6 +3,7 @@ import { celebrations } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
 
 const description = "Explore thoughtful details, expressive designs, and inspiration for life’s special moments.";
+const collectionImageSizes = "(min-width: 1440px) 650px, (min-width: 768px) 46vw, 92vw";
 
 export const metadata = pageMetadata({ title: "Our Events", description, path: "/events" });
 
@@ -18,7 +19,7 @@ export default function EventsPage() {
           <section className="event-collection" aria-labelledby="portfolio-title">
             <h2 id="portfolio-title">Featured celebrations</h2>
             <div className="celebration-grid">
-              {portfolio.map((event) => <CelebrationCard key={event.slug} event={event} />)}
+              {portfolio.map((event) => <CelebrationCard key={event.slug} event={event} sizes={collectionImageSizes} />)}
             </div>
           </section>
         )}
@@ -29,7 +30,7 @@ export default function EventsPage() {
               <p>Illustrative concepts to help you imagine the details of your day.</p>
             </div>
             <div className="celebration-grid">
-              {concepts.map((event) => <CelebrationCard key={event.slug} event={event} />)}
+              {concepts.map((event) => <CelebrationCard key={event.slug} event={event} sizes={collectionImageSizes} />)}
             </div>
           </section>
         )}

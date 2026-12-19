@@ -2,7 +2,7 @@
 
 A Next.js website for Kouri’s event planning and design business in Palmdale, serving Los Angeles and the Antelope Valley. The site includes an inspiration gallery, service and About pages, an inquiry form, and privacy information.
 
-The site takes its black, gold, and white palette from the supplied logo reference. The hero headline uses the Great Vibes script from the circular monogram, and the celebration photos display in black and white. The monogram is a temporary redraw based on the reference images.
+The site takes its black, gold, and white interface palette from the supplied logo reference. The hero headline uses the Great Vibes script from the circular monogram. Celebration photographs display in full color. The monogram is a temporary redraw based on the reference images.
 
 ## Run locally
 
@@ -55,7 +55,7 @@ To enable tracking after approval, enable Vercel Web Analytics for the project, 
 - Use the `verifiedContribution` field when Kouri confirms her role in a real event. The collection page displays portfolio photographs and concepts in their own sections.
 - Replace the temporary wordmark in `src/components/brand.tsx` and update the favicon and share image with approved brand artwork.
 
-The seven event photographs are AI-generated illustrations. The About page uses a tablescape detail for its supporting image. The desktop and mobile mockups and the original brand photography were unavailable, so the initial layout follows the written design brief.
+The celebration gallery includes four reference photos supplied for the website. The garden hero and detail photos are AI-generated illustrations. The About page uses a tablescape detail for its supporting image.
 
 ## Owner review
 

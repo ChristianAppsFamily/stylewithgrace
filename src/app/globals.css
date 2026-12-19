@@ -232,7 +232,6 @@ body:has(dialog[open]) { overflow: hidden; }
   background: #252525;
 }
 .photograph { object-fit: cover; }
-.photograph, .lightbox-stage img { filter: grayscale(1); }
 .hero-photo .photo-label {
   margin: 0;
   padding-block: 7px 0;
@@ -363,6 +362,8 @@ body:has(dialog[open]) { overflow: hidden; }
 .event-heading > p:last-child { max-width: 56ch; margin-top: 15px; color: var(--secondary); }
 .event-gallery { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; gap: 19px; }
 .gallery-image { position: relative; display: block; overflow: hidden; width: 100%; aspect-ratio: 1.53; background: var(--matte); cursor: zoom-in; }
+.event-gallery:has(> figure:only-child) { grid-template-columns: minmax(0, 36rem); }
+.event-gallery > figure:only-child .gallery-image { aspect-ratio: 3 / 4; }
 .expand-image { position: absolute; right: 12px; bottom: 12px; display: grid; width: 42px; height: 42px; place-items: center; color: var(--ink); background: var(--paper); }
 figure figcaption { margin-top: 7px; color: var(--secondary); font-size: .73rem; }
 .event-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 22px; margin-top: 35px; padding-top: 28px; border-top: 1px solid var(--accent); }
@@ -583,6 +584,10 @@ figure figcaption { margin-top: 7px; color: var(--secondary); font-size: .73rem;
   .small-rule { gap: 8px; }
   .small-rule::before { width: 13px; }
   .process-list { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (min-width: 768px) {
+  .event-collection .celebration-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
