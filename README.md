@@ -2,7 +2,7 @@
 
 A Next.js website for Kouri’s event planning and design business in Palmdale, serving Los Angeles and the Antelope Valley. The site includes an inspiration gallery, service and About pages, an inquiry form, and privacy information.
 
-This version pairs white and deep plum with tangerine buttons and upright Bricolage Grotesque. The homepage uses offset panels and a staggered desktop gallery.
+The site takes its black, gold, and white palette from the supplied logo reference. The main headline uses calligraphic Lora Medium Italic, and the celebration photos display in black and white. The circular monogram is a temporary redraw based on the reference images.
 
 ## Run locally
 

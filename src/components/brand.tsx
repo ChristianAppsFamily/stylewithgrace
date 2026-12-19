@@ -1,11 +1,16 @@
+import Image from "next/image";
 import Link from "next/link";
 import { business } from "@/lib/business";
+import { sitePath } from "@/lib/site-path";
 
-export function Wordmark({ footer = false }: { footer?: boolean }) {
+export function Wordmark() {
   return (
-    <Link className={footer ? "wordmark wordmark--footer" : "wordmark"} href="/" aria-label="Style With Grace Events home">
-      <span className="wordmark-name">{business.wordmark}{" "}</span>
-      <span className="wordmark-events"><span>EVENTS</span></span>
+    <Link className="wordmark" href="/" aria-label="Style With Grace Events home">
+      <Image className="wordmark-mark" src={sitePath("/images/brand/monogram.png")} alt="" width={56} height={56} unoptimized />
+      <span className="wordmark-copy">
+        <span className="wordmark-name">{business.wordmark}{" "}</span>
+        <span className="wordmark-events"><span>EVENTS</span></span>
+      </span>
     </Link>
   );
 }

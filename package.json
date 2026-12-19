@@ -14,7 +14,6 @@
     "test": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.2.0",
     "@fontsource-variable/manrope": "^5.2.0",
     "@fontsource/lora": "^5.3.1",
     "@hookform/resolvers": "^5.2.0",

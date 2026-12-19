@@ -9,10 +9,11 @@ import { images } from "@/lib/images";
 import "./globals.css";
 
 const display = localFont({
-  src: "../../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2",
-  weight: "200 800",
-  variable: "--font-bricolage",
+  src: "../../node_modules/@fontsource/lora/files/lora-latin-500-normal.woff2",
+  weight: "500",
+  variable: "--font-lora",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
 const manrope = localFont({
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
   robots: { index: indexable, follow: indexable },
 };
 
-export const viewport: Viewport = { themeColor: "#FFFFFF", viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: "#090909", viewportFit: "cover" };
 
 const structuredData = {
   "@context": "https://schema.org",

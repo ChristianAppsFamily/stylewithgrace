@@ -21,7 +21,7 @@ export function Footer() {
       <div className="container-site">
         <div className="footer-main">
           <div className="footer-brand">
-            <Wordmark footer />
+            <Wordmark />
             <p>Event Planning &amp; Design</p>
           </div>
           <address className="footer-contact">
